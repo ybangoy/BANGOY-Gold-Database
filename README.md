@@ -1,5 +1,7 @@
 # Gold Tier Duckdb Streamlit Dashboard
 
+run this on powershell: streamlit run app.py
+
 Instruction: take home activity, in the last activity, make a dashboard using streamlit dont use pandas, use raw query using duckdb. Deadline dec 9
 
 ---
